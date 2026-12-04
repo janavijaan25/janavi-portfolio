@@ -1455,15 +1455,17 @@ img {
 
 .portfolio-background-text {
     position: absolute;
-    top: 50%;
+    top: 45%;
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%) scaleX(1.35);
+
     width: 100%;
     white-space: nowrap;
     text-align: center;
-    font-size: clamp(100px, 20vw, 290px);
+
+    font-size: clamp(120px, 17vw, 260px);
     font-weight: 900;
-    letter-spacing: 12px;
+    letter-spacing: -5px;
     line-height: 1;
 
     background: linear-gradient(
@@ -1476,11 +1478,11 @@ img {
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
+
     opacity: 0.30;
     z-index: 1;
     pointer-events: none;
 }
-
 .hero-intro .hero-portrait {
     position: relative;
     right: auto;
