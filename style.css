@@ -1463,7 +1463,7 @@ img {
     text-align: center;
     font-size: clamp(48px, 11vw, 170px);
     font-weight: 900;
-    letter-spacing: 12px;
+    letter-spacing: clamp(1px,0.6vw,8px);
     line-height: 1;
     background: linear-gradient(
         90deg,
