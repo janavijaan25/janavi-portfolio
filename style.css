@@ -1561,7 +1561,7 @@ img {
 
     .portfolio-background-text {
         top: 45%;
-        font-size: clamp(65px, 16vw, 125px);
+        font-size: clamp(75px, 16vw, 125px);
         letter-spacing: -3px;
         transform: translate(-50%, -50%) scaleX(0.78);
     }
