@@ -1461,7 +1461,7 @@ img {
     width: 100%;
     white-space: nowrap;
     text-align: center;
-    font-size: clamp(100px, 20vw, 290px);
+    font-size: clamp(48px, 11vw, 170px);
     font-weight: 900;
     letter-spacing: 12px;
     line-height: 1;
