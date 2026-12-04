@@ -1461,9 +1461,9 @@ img {
     width: 100%;
     white-space: nowrap;
     text-align: center;
-    font-size: clamp(145px, 11vw, 170px);
+    font-size: clamp(48px, 17vw, 170px);
     font-weight: 900;
-    letter-spacing: -2px;
+    letter-spacing: clamp(1px,0.6vw,8px);
     line-height: 1;
     background: linear-gradient(
         90deg,
@@ -1555,7 +1555,7 @@ img {
     }
 
     .portfolio-background-text {
-        top: 35%;
+        top: 45%;
         font-size: 16vw;
         letter-spacing: 3px;
     }
@@ -1667,6 +1667,23 @@ body > *:not(.site-background) {
 }
 
 .stars-three {
+    background-image:
+        radial-gradient(1px 1px at 120px 50px, #fff, transparent),
+        radial-gradient(2px 2px at 240px 140px, #22D3EE, transparent),
+        radial-gradient(1px 1px at 60px 240px, #fff, transparent);
+    background-size: 320px 320px;
+    animation-delay: -3s;
+}
+.stars-four {
+    background-image:
+        radial-gradient(1px 1px at 120px 50px, #fff, transparent),
+        radial-gradient(2px 2px at 240px 140px, #22D3EE, transparent),
+        radial-gradient(1px 1px at 60px 240px, #fff, transparent);
+    background-size: 320px 320px;
+    animation-delay: -3s;
+}
+
+.stars-five {
     background-image:
         radial-gradient(1px 1px at 120px 50px, #fff, transparent),
         radial-gradient(2px 2px at 240px 140px, #22D3EE, transparent),
