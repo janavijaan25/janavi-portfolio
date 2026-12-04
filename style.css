@@ -1463,7 +1463,7 @@ img {
     white-space: nowrap;
     text-align: center;
 
-    font-size: clamp(200px, 15vw, 300px);
+    font-size: clamp(300px, 17vw, 400px);
     font-weight: 900;
     letter-spacing: -5px;
     line-height: 1;
@@ -1561,7 +1561,7 @@ img {
 
     .portfolio-background-text {
         top: 45%;
-        font-size: clamp(65px, 13vw, 125px);
+        font-size: clamp(85px, 12vw, 125px);
         letter-spacing: -2px;
         transform: translate(-50%, -50%) scaleX(0.78);
     }
