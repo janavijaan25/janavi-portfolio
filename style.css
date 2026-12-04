@@ -1461,9 +1461,9 @@ img {
     width: 100%;
     white-space: nowrap;
     text-align: center;
-    font-size: clamp(48px, 11vw, 170px);
+    font-size: clamp(35px, 8vw, 120px);
     font-weight: 900;
-    letter-spacing: clamp(1px,0.6vw,8px);
+    letter-spacing: 0;
     line-height: 1;
     background: linear-gradient(
         90deg,
