@@ -2281,4 +2281,6 @@ solid rgba(139, 92, 246, 0.5);
     box-shadow: none;
     z-index: 3;
 }
-
+.hero-intro .hero-intro-details {
+    margin-top: 35px;
+}
