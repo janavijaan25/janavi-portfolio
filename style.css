@@ -2127,22 +2127,144 @@ solid rgba(139, 92, 246, 0.5);
     position: relative;
 }
 
-.hero-intro .hero-portrait {
+
+/* ===== NEW HERO INTRO DESIGN ===== */
+
+.hero-intro {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 125px 5% 55px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.hero-intro-content {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.portfolio-background-text {
     position: absolute;
-    top: 50%;
+    top: 37%;
     left: 50%;
     transform: translate(-50%, -50%);
-
-    width: 280px;
-    height: 350px;
-
-    object-fit: contain;
-    object-position: center;
-
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-
-    z-index: 2;
+    width: 100%;
+    white-space: nowrap;
+    text-align: center;
+    font-size: clamp(75px, 15vw, 210px);
+    font-weight: 800;
+    letter-spacing: 8px;
+    color: rgba(139, 92, 246, 0.10);
+    z-index: 1;
     pointer-events: none;
 }
+
+.hero-intro .hero-label {
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 4;
+}
+
+.hero-intro .hero-portrait {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: clamp(300px, 36vw, 440px);
+    height: min(58vh, 520px);
+    margin: 0 auto;
+    border: 1px solid rgba(139, 92, 246, 0.5);
+    border-radius: 220px 220px 18px 18px;
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        rgba(139, 92, 246, 0.2),
+        rgba(10, 10, 15, 0.95)
+    );
+    box-shadow:
+        0 0 35px rgba(139, 92, 246, 0.2),
+        0 0 100px rgba(139, 92, 246, 0.12);
+}
+
+.hero-intro .hero-portrait img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+.hero-intro-details {
+    margin-top: 22px;
+    position: relative;
+    z-index: 4;
+}
+
+.hero-intro-details h1 {
+    font-size: clamp(24px, 3vw, 36px);
+    letter-spacing: 3px;
+    margin-bottom: 7px;
+}
+
+.hero-intro-details p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #22D3EE;
+    margin-bottom: 5px;
+}
+
+.hero-intro-details span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.hero-intro .hero-buttons {
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.hero-intro .hero-footer {
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 35px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+
+    .hero-intro {
+        padding: 125px 5% 40px;
+    }
+
+    .portfolio-background-text {
+        top: 35%;
+        font-size: 16vw;
+        letter-spacing: 3px;
+    }
+
+    .hero-intro .hero-portrait {
+        width: min(78vw, 340px);
+        height: 430px;
+    }
+
+    .hero-intro-details h1 {
+        font-size: 27px;
+    }
+
+    .hero-intro-details p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .hero-intro .hero-footer {
+        margin-top: 25px;
+    }
+}
+
