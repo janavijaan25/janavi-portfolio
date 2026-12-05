@@ -165,7 +165,7 @@ img {
 
 .header {
     position: fixed;
-    top: 20px;
+    top: 65px;
     left: 5%;
     width: 90%;
     z-index: 1000;
@@ -1517,7 +1517,7 @@ img {
 }
 
 .hero-intro-details {
-    margin-top: 300px;
+    margin-top: 40px;
     position: relative;
     z-index: 4;
 }
@@ -2181,4 +2181,42 @@ section {
 #home .space-orb,
 .hero-intro .space-orb {
     display: none !important;
+}
+/* INTRO PAGE PORTRAIT */
+.hero-portrait {
+    position: absolute;
+    right: 8%;
+    bottom: 0;
+    width: 340px;
+    height: 480px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.hero-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom center;
+
+    border: none;
+    border-radius: 0;
+    outline: none;
+    box-shadow: none;
+    background: transparent;
+}
+
+/* MOBILE ALIGNMENT */
+@media (max-width: 768px) {
+    .hero-portrait {
+        right: 50%;
+        transform: translateX(50%);
+        bottom: 0;
+        width: 230px;
+        height: 330px;
+        opacity: 0.9;
+    }
 }
