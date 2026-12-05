@@ -2171,26 +2171,23 @@ solid rgba(139, 92, 246, 0.5);
     position: relative;
     z-index: 4;
 }
-
 .hero-intro .hero-portrait {
+    display: block;
     position: relative;
-    right: auto;
-    bottom: auto;
-    width: clamp(300px, 36vw, 440px);
-    height: min(58vh, 520px);
-    margin: 0 auto;
-    border: 1px solid rgba(139, 92, 246, 0.5);
-    border-radius: 220px 220px 18px 18px;
-    overflow: hidden;
-    background: linear-gradient(
-        145deg,
-        rgba(139, 92, 246, 0.2),
-        rgba(10, 10, 15, 0.95)
-    );
-    box-shadow:
-        0 0 35px rgba(139, 92, 246, 0.2),
-        0 0 100px rgba(139, 92, 246, 0.12);
+    width: 230px;
+    height: auto;
+    max-height: 320px;
+    object-fit: contain;
+    object-position: center bottom;
+    border-radius: 0;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background: transparent;
+    margin: 0 auto 20px;
+    z-index: 3;
 }
+
 
 .hero-intro .hero-portrait img {
     width: 100%;
