@@ -2267,4 +2267,18 @@ solid rgba(139, 92, 246, 0.5);
         margin-top: 25px;
     }
 }
+/* Intro page portrait */
+.hero-intro .hero-portrait {
+    display: block;
+    position: relative;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    margin: 0 auto 25px;
+    border: none;
+    box-shadow: none;
+    z-index: 3;
+}
 
