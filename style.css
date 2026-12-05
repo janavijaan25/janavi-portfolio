@@ -1,6 +1,6 @@
 
 /* =========================================
-   JANAVI PORTFOLIO — DEEP SPACE DESIGN SYSTEM
+   JANAVI PORTFOLIO — DEEP SPACE SYSTEM
    ========================================= */
 
 /* 1. GOOGLE FONT & GLOBAL VARIABLES */
@@ -1441,33 +1441,25 @@ img {
 
 .portfolio-background-text {
     position: absolute;
-    top: 50%;
+    top: 39%;
     left: 50%;
     transform: translate(-50%, -50%);
-
     width: 100%;
-    padding: 0 2%;
     white-space: nowrap;
     text-align: center;
-
-    font-family: var(--font-heading);
-    font-size: clamp(65px, 16vw, 220px);
+    font-size: clamp(100px, 20vw, 290px);
     font-weight: 900;
-    letter-spacing: -0.045em;
+    letter-spacing: 12px;
     line-height: 1;
-
     background: linear-gradient(
         90deg,
         #8B5CF6,
         #22D3EE,
         #EC4899
     );
-
-    background-size: 200% auto;
     -webkit-background-clip: text;
     background-clip: text;
-    -webkit-text-fill-color: transparent;
-
+    color: transparent;
     opacity: 0.30;
     z-index: 1;
     pointer-events: none;
