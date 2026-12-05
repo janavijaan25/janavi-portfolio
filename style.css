@@ -1451,37 +1451,6 @@ img {
     overflow: hidden;
 }
 
-.hero-intro .hero-portrait {
-    position: relative;
-    right: auto;
-    bottom: auto;
-    width: clamp(340px, 40vw, 500px);
-    height: min(62vh, 560px);
-    margin: 0 auto;
-    border: none;
-    border-radius: 0;
-    background: transparent;
-    box-shadow: none;
-}
-
-.hero-intro .hero-portrait img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    object-position: center 20%;
-}
-
-
-
-
-.hero-intro .hero-portrait img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    object-position: center 20%;
-}
 
 .hero-intro-details {
     margin-top: 300px;
