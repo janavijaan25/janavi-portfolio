@@ -304,21 +304,6 @@ img {
    STEP 16 — DEEP SPACE HERO SECTION
    ========================================= */
 
-.hero {
-    min-height: 100vh;
-    position: relative;
-    display: flex;
-    align-items: center;
-    padding: 160px 10% 90px;
-    overflow: hidden;
-
-    background:
-        radial-gradient(ellipse at 75% 40%,
-        rgba(91, 33, 182, 0.15), transparent 45%),
-        radial-gradient(ellipse at 15% 85%,
-        rgba(8, 145, 178, 0.10), transparent 40%),
-        var(--bg-primary);
-}
 
 .hero-content {
     position: relative;
