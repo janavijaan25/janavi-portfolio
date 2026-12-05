@@ -126,3 +126,93 @@
     .hero-intro .hero-intro-details {
         margin-top: 0;
     }
+/* ===== HERO PORTRAIT AND TEXT ALIGNMENT ===== */
+
+.hero-intro .hero-intro-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    gap: 0 !important;
+}
+
+/* Natural portrait - no circle, frame or border */
+
+.hero-intro img.hero-portrait {
+    display: block !important;
+    position: relative !important;
+
+    width: 230px !important;
+    height: auto !important;
+    max-height: 320px !important;
+
+    object-fit: contain !important;
+    object-position: center bottom !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    background: transparent !important;
+    clip-path: none !important;
+
+    margin: 0 auto 18px !important;
+    padding: 0 !important;
+
+    z-index: 3;
+}
+
+/* Welcome text */
+
+.hero-intro .hero-label {
+    margin: 0 auto 18px !important;
+    text-align: center !important;
+}
+
+/* Name and department */
+
+.hero-intro .hero-intro-details {
+    width: 100%;
+    margin: 0 auto !important;
+    padding: 0;
+    text-align: center !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-intro .hero-intro-details h1 {
+    margin: 0 0 8px !important;
+    text-align: center !important;
+}
+
+.hero-intro .hero-intro-details p {
+    margin: 0 0 6px !important;
+    text-align: center !important;
+}
+
+.hero-intro .hero-intro-details span {
+    text-align: center !important;
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 768px) {
+    .hero-intro img.hero-portrait {
+        width: 200px !important;
+        max-height: 270px !important;
+        height: auto !important;
+        margin-bottom: 16px !important;
+    }
+
+    .hero-intro .hero-intro-details h1 {
+        font-size: 27px;
+    }
+
+    .hero-intro .hero-intro-details p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}
