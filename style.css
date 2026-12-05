@@ -2166,6 +2166,14 @@ solid rgba(139, 92, 246, 0.5);
 
     width: 280px;
     height: 350px;
-    object-fit: cover;
-    object-position: center top;
+
+    object-fit: contain;
+    object-position: center;
+
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    z-index: 2;
+    pointer-events: none;
 }
