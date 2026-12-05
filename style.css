@@ -1437,18 +1437,23 @@ img {
     gap: 18px;
 }
 
+/* ===== PORTFOLIO BACKGROUND TEXT ===== */
+
 .portfolio-background-text {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+
     width: 100%;
+    padding: 0 2%;
     white-space: nowrap;
     text-align: center;
 
-    font-size: clamp(100px, 20vw, 290px);
+    font-family: var(--font-heading);
+    font-size: clamp(65px, 16vw, 220px);
     font-weight: 900;
-    letter-spacing: 12px;
+    letter-spacing: -0.045em;
     line-height: 1;
 
     background: linear-gradient(
@@ -1458,9 +1463,10 @@ img {
         #EC4899
     );
 
+    background-size: 200% auto;
     -webkit-background-clip: text;
     background-clip: text;
-    color: transparent;
+    -webkit-text-fill-color: transparent;
 
     opacity: 0.30;
     z-index: 1;
@@ -1550,11 +1556,13 @@ img {
     }
 
     .portfolio-background-text {
-        top: 45%;
-        font-size: clamp(85px, 12vw, 125px);
-        letter-spacing: -2px;
-        transform: translate(-50%, -50%) scaleX(0.78);
-    }
+    top: 45%;
+    width: 100%;
+    padding: 0 2%;
+    font-size: 12vw;
+    letter-spacing: -0.06em;
+    transform: translate(-50%, -50%);
+}
 
     .hero-intro .hero-portrait {
         width: min(78vw, 340px);
