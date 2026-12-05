@@ -2154,3 +2154,18 @@ section {
 solid rgba(139, 92, 246, 0.5);
     box-shadow: 0 0 35px rgba(139, 92, 246, 0.25);
 }
+.hero-intro {
+    position: relative;
+}
+
+.hero-intro .hero-portrait {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center top;
+}
